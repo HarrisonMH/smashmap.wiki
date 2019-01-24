@@ -1,3 +1,3 @@
 Screenshot of the current working version:
 
-![](https://imgur.com/DLQLZPA)
+![](https://i.imgur.com/jVa9O74.png)
